@@ -11,7 +11,7 @@ I belong to no single team. I go where the problem is hardest, set the technical
 
 **[Website](https://redyapr.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/redyapr)** · **[Email](mailto:redy.apriyadi@gmail.com)** · [Bahasa Indonesia](https://redyapr.github.io/id/)
 
-## What I’ve built down here
+## What I’ve built below the surface
 
 <table>
   <tr>
