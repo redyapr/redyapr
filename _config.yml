@@ -1,1 +1,11 @@
-theme: jekyll-theme-architect
+theme: jekyll-theme-primer
+title: Redy Apriyadi
+description: Cross-Team Engineer at Shipper in Jakarta. The best systems work below the surface.
+
+# Primer prints the site title above the page unless the page has the same title.
+# The hero already shows the name, so give the page that title.
+defaults:
+  - scope:
+      path: ""
+    values:
+      title: Redy Apriyadi
