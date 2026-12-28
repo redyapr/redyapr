@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-I’m Redy Apriyadi, Cross-Team Engineer at Shipper in Jakarta. For ten years I’ve built the part nobody sees: the services, data and automation a business runs on.
+I’m Redy Apriyadi, Cross-Team Engineer in Jakarta. For ten years I’ve built the part nobody sees: the services, data and automation a business runs on.
 
 I belong to no single team. I go where the problem is hardest, set the technical standards every team shares, and put AI agents to work in finance and operations with people still in charge of the decisions.
 
